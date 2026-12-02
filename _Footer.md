@@ -1,0 +1,1 @@
+📦 [Dépôt](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours) · 📜 [Licence Apache 2.0](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/blob/main/LICENSE) · © 2026 Paul Romano · [LinkedIn](https://www.linkedin.com/in/paulromano/)
