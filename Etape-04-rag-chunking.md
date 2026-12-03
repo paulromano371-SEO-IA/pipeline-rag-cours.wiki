@@ -2,7 +2,7 @@
 
 ![famille](https://img.shields.io/badge/famille-Ingestion-1f6feb) ![étape](https://img.shields.io/badge/Étape%204%20%2F%2015-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Frag--chunking-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/rag-chunking)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
 | `pivot.md` enrichi | `chunks.json` | Non |
 

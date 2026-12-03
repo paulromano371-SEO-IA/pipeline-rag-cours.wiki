@@ -62,36 +62,36 @@ flowchart LR
 
 ### ① Ingestion d'un pdf dans la base RAG
 
-| # | Commande | Ce qu'elle fait | Claude ? |
+| # | Commande | Ce qu'elle fait | Appels `claude -p` |
 |:-:|---|---|:-:|
-| 1 | [`/cours-condense`](Etape-01-cours-condense) | Condense le pdf en un cours en français (PDF LaTeX, schémas originaux) | 🤖 |
-| 2 | [`/rag-extraction`](Etape-02-rag-extraction) | Convertit le PDF condensé en markdown « pivot » + images | ⚙️ |
-| 3 | [`/rag-nottext`](Etape-03-rag-nottext) | Décrit en français images, code et formules pour les rendre cherchables | 🤖 |
-| 4 | [`/rag-chunking`](Etape-04-rag-chunking) | Découpe en morceaux de ~400 tokens sans couper code, image ou formule | ⚙️ |
-| 5 | [`/rag-index`](Etape-05-rag-index) | Calcule les embeddings (`BAAI/bge-m3`, local) et indexe dans Chroma | ⚙️ |
-| 6 | [`/rag-concepts`](Etape-06-rag-concepts) | Extrait 3 à 8 concepts par chunk, avec leur sens dans le passage | 🤖 |
-| 7 | [`/rag-graphe`](Etape-07-rag-graphe) | Relie les concepts dans le graphe Kuzu commun, fusionne les doublons | 🤖 |
-| ⚙️ | [`/ragpipeline`](Orchestrateur-ragpipeline) | **Enchaîne les étapes 1 à 7** automatiquement | 🤖 |
+| 1 | [`/cours-condense`](Etape-01-cours-condense) | Condense le pdf en un cours en français (PDF LaTeX, schémas originaux) | ✅ |
+| 2 | [`/rag-extraction`](Etape-02-rag-extraction) | Convertit le PDF condensé en markdown « pivot » + images |  |
+| 3 | [`/rag-nottext`](Etape-03-rag-nottext) | Décrit en français images, code et formules pour les rendre cherchables | ✅ |
+| 4 | [`/rag-chunking`](Etape-04-rag-chunking) | Découpe en morceaux de ~400 tokens sans couper code, image ou formule |  |
+| 5 | [`/rag-index`](Etape-05-rag-index) | Calcule les embeddings (`BAAI/bge-m3`, local) et indexe dans Chroma |  |
+| 6 | [`/rag-concepts`](Etape-06-rag-concepts) | Extrait 3 à 8 concepts par chunk, avec leur sens dans le passage | ✅ |
+| 7 | [`/rag-graphe`](Etape-07-rag-graphe) | Relie les concepts dans le graphe Kuzu commun, fusionne les doublons | ✅ |
+| ⚙️ | [`/ragpipeline`](Orchestrateur-ragpipeline) | **Enchaîne les étapes 1 à 7** automatiquement | via 1, 3, 6, 7 |
 
 ### ② Qualité, contenu et publication
 
-| # | Commande | Ce qu'elle fait | Claude ? |
+| # | Commande | Ce qu'elle fait | Appels `claude -p` |
 |:-:|---|---|:-:|
-| 8 | [`/rag-integrity`](Etape-08-rag-integrity) | Audite la qualité du graphe (à la demande) | 🤖 |
-| 9 | [`/expressions-article`](Etape-09-expressions-article) | Repère dans un article les sujets qui méritent leur propre article | 🤖 |
-| 10 | [`/create-content`](Etape-10-create-content) | Rédige un article pédagogique 100 % sourcé dans le corpus | 🤖 |
-| 11 | [`/modify-content`](Etape-11-modify-content) | Passe le code de l'article en français (commentaires, noms) | 🤖 |
-| 12 | [`/optimize-content`](Etape-12-optimize-content) | Améliore la lecture : titres, paragraphes, enchaînements | 🤖 |
-| 13 | [`/publish-content`](Etape-13-publish-content) | Envoie l'article en brouillon WordPress avec ses images | ⚙️ |
+| 8 | [`/rag-integrity`](Etape-08-rag-integrity) | Audite la qualité du graphe (à la demande) | ✅ |
+| 9 | [`/expressions-article`](Etape-09-expressions-article) | Repère dans un article les sujets qui méritent leur propre article | ✅ |
+| 10 | [`/create-content`](Etape-10-create-content) | Rédige un article pédagogique 100 % sourcé dans le corpus | ✅ |
+| 11 | [`/modify-content`](Etape-11-modify-content) | Passe le code de l'article en français (commentaires, noms) | ✅ |
+| 12 | [`/optimize-content`](Etape-12-optimize-content) | Améliore la lecture : titres, paragraphes, enchaînements | ✅ |
+| 13 | [`/publish-content`](Etape-13-publish-content) | Envoie l'article en brouillon WordPress avec ses images |  |
 
 ### ③ Maillage interne
 
-| # | Commande | Ce qu'elle fait | Claude ? |
+| # | Commande | Ce qu'elle fait | Appels `claude -p` |
 |:-:|---|---|:-:|
-| 14 | [`/maillage`](Etape-14-maillage) | Propose les liens internes entre articles, avec preuve | 🤖 |
-| 15 | [`/publish-maillage`](Etape-15-publish-maillage) | Pose ces liens dans les articles en ligne | ⚙️ |
+| 14 | [`/maillage`](Etape-14-maillage) | Propose les liens internes entre articles, avec preuve | ✅ |
+| 15 | [`/publish-maillage`](Etape-15-publish-maillage) | Pose ces liens dans les articles en ligne |  |
 
-<sub>🤖 = fait appel à Claude · ⚙️ = script déterministe</sub>
+<sub>Toutes les commandes sont lancées par Claude dans la session et contiennent des étapes déterministes. ✅ = certaines étapes font en plus des appels `claude -p` en mode headless.</sub>
 
 ## 🚦 Par où commencer ?
 

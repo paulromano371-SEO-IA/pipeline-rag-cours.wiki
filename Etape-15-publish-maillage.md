@@ -2,7 +2,7 @@
 
 ![famille](https://img.shields.io/badge/famille-Maillage-db2777) ![étape](https://img.shields.io/badge/Étape%2015%20%2F%2015-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Fpublish--maillage-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/publish-maillage)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
 | Rapport de maillage | Liens posés sur WordPress | Non |
 

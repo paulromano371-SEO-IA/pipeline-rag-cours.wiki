@@ -2,9 +2,9 @@
 
 ![famille](https://img.shields.io/badge/famille-Orchestrateur-475569) ![étape](https://img.shields.io/badge/Étapes%201%20à%207-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Fragpipeline-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/ragpipeline)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
-| PDF source | Pdf ingéré (étapes 1 à 7) | Oui |
+| PDF source | Pdf ingéré (étapes 1 à 7) | Via les étapes 1, 3, 6 et 7 |
 
 > Enchaîne toutes les étapes du pipeline RAG sur un pdf, de bout en bout, pour l'intégrer à la base de connaissances.
 

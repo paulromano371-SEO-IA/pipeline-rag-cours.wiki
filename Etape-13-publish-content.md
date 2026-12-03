@@ -2,7 +2,7 @@
 
 ![famille](https://img.shields.io/badge/famille-Publication-16a34a) ![étape](https://img.shields.io/badge/Étape%2013%20%2F%2015-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Fpublish--content-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/publish-content)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
 | Article optimisé | Brouillon WordPress | Non |
 

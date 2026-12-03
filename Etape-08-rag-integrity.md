@@ -2,7 +2,7 @@
 
 ![famille](https://img.shields.io/badge/famille-Qualité-8250df) ![étape](https://img.shields.io/badge/Étape%208%20%2F%2015-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Frag--integrity-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/rag-integrity)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
 | Graphe Kuzu | Rapports dans `rag_data/audit/` | Oui |
 

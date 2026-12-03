@@ -2,7 +2,7 @@
 
 ![famille](https://img.shields.io/badge/famille-Contenu-d97706) ![étape](https://img.shields.io/badge/Étape%2011%20%2F%2015-grey) [![code](https://img.shields.io/badge/code-.claude%2Fskills%2Fmodify--content-black?logo=github)](https://github.com/paulromano371-SEO-IA/pipeline-rag-cours/tree/main/.claude/skills/modify-content)
 
-| 📥 Entrée | 📤 Sortie | 🤖 Appels Claude |
+| 📥 Entrée | 📤 Sortie | 🤖 Appels `claude -p` |
 |---|---|---|
 | `article.md` | Code de l'article en français | Oui |
 
