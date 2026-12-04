@@ -12,11 +12,11 @@ Rag4Wordpress n'utilise jamais l'API payante d'Anthropic. Chaque agent appelle C
 
 | | |
 |---|---:|
-| Appels à Claude | **497 547** en 52 jours |
-| Coût si tout était passé par l'API (Haiku 5.5, TTC) | **1 166,74 €** |
-| Abonnement Claude Pro | 21,60 € / mois |
-| Coût réel de l'abonnement sur 52 jours (prorata) | **36,90 €** |
-| **Économie sur la période** | **1 129,84 €**, soit environ **97 %** |
+| **Nombre d'appels à Claude** | 497 547 en 52 jours |
+| **Coût si tout était passé par l'API (Haiku 5.5, TTC)** | 1 166,74 € |
+| **Abonnement Claude Pro TTC** | 21,60 €/mois |
+| **Coût réel de l'abonnement sur 52 jours (prorata)** | 36,90 € |
+| **Économie sur la période** | 1 129,84 €, soit environ **97 %** |
 
 > Prorata : 21,60 € ÷ 30,44 jours (mois moyen) × 52 jours = 36,90 €
 
