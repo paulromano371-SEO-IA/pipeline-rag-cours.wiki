@@ -19,6 +19,10 @@ Transformer des **pdf techniques complexes** en **cours condensés pédagogiques
 
 > 💡 Le corpus est la **seule source de faits** : chaque article est rédigé à partir de ce que contiennent réellement les supports condensés, jamais de mémoire.
 
+## Démo
+
+https://github.com/user-attachments/assets/7f3fa9c2-2852-4a48-a07d-a81a00ea088b
+
 ## 🗺️ Le pipeline en un coup d'œil
 
 ```mermaid
