@@ -10,6 +10,7 @@ Rag4Wordpress n'utilise jamais l'API payante d'Anthropic. Chaque agent appelle C
 
 ### Les chiffres réels du projet (13/10/2026 → 03/12/2026)
 
+| | |
 |---|---:|
 | Appels à Claude | **497 547** en 52 jours |
 | Coût si tout était passé par l'API (Haiku 5.5, TTC) | **1 166,74 €** |
