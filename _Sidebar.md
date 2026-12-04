@@ -1,6 +1,7 @@
 ### [🏠 Accueil](Home)
 
 **🚀 Démarrer**
+- [🎬 Démo](Demo)
 - [🛠️ Installation](Installation)
 - [▶️ Démarrage dans Claude Desktop](Demarrage-dans-Claude-Desktop)
 - [📂 Organisation des données](Organisation-des-donnees)
